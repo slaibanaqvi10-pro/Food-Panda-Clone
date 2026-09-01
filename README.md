@@ -66,8 +66,7 @@ Open `index.html` in your web browser.
 For the best development experience, you can use **Visual Studio Code** with the **Live Server** extension.
 
 ## 📸 Screenshots
-
-Add screenshots of your project here:
+screenshots will add soon
 
 ```markdown
 ![Home Page](screenshots/home.png)
